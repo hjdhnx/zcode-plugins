@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Build / test outputs
+dist/
+build/
+*.log
+
+# Local toolchains / vendor payloads (never commit big binaries)
+vendor/
+toolchain/
+.ipa-toolchain/

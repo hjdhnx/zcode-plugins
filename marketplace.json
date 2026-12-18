@@ -1,0 +1,47 @@
+{
+  "name": "hjdhnx-zcode-plugins",
+  "description": "Open-source ZCode plugin marketplace by hjdhnx: practical developer tools for ZCode, starting with ipa-build (iOS .ipa build/pack/resign and Android APK toolkit).",
+  "description_i18n": {
+    "en": "Open-source ZCode plugin marketplace by hjdhnx: practical developer tools for ZCode, starting with ipa-build (iOS .ipa build/pack/resign and Android APK toolkit).",
+    "zh-CN": "hjdhnx 的开源 ZCode 插件市场：收录实用的 ZCode 开发者工具，首发插件 ipa-build（iOS .ipa 打包/重签名 + Android APK 工具）。"
+  },
+  "owner": {
+    "name": "hjdhnx",
+    "url": "https://github.com/hjdhnx"
+  },
+  "plugins": [
+    {
+      "name": "ipa-build",
+      "source": "./plugins/ipa-build",
+      "version": "1.6.1",
+      "description": "Build installable .ipa from iOS sources, .app bundles or existing ipas: bundled iPhoneOS 16.5 SDK and zsign cross-compile arm64, re-tag bundle id, resign and sign with a certificate; Swift/SwiftUI sources are auto-converted to Objective-C before building. Also handles Android apk rename/align/resign and Java-source apk builds with no JDK or Android SDK needed. Toolchain defaults to a non-system drive (Windows: <drive>:\\zcode-toolchain) so C: stays clean.",
+      "description_i18n": {
+        "en": "Build installable .ipa from iOS sources, .app bundles or existing ipas: bundled iPhoneOS 16.5 SDK and zsign cross-compile arm64, re-tag bundle id, resign and sign with a certificate; Swift/SwiftUI sources are auto-converted to Objective-C before building. Also handles Android apk rename/align/resign and Java-source apk builds with no JDK or Android SDK needed. Toolchain defaults to a non-system drive (Windows: <drive>:\\zcode-toolchain) so C: stays clean.",
+        "zh-CN": "把 iOS 源码、.app 或已有 .ipa 打包成可安装的 .ipa（iPhoneOS 16.5 SDK + zsign，支持改 bundle id、重签名、证书签名；Swift/SwiftUI 自动转 Objective-C 再编），也支持 Android apk 改包名、对齐、重签与从 Java 源码编译。工具链默认放非系统盘（Windows 为 <盘>:\\zcode-toolchain，可用 IPA_HOME 覆盖），不占 C 盘空间。"
+      },
+      "displayName": "IPA Build",
+      "displayName_i18n": {
+        "en": "IPA Build",
+        "zh-CN": "IPA 打包"
+      },
+      "category": "developer-tools",
+      "tags": [
+        "ipa",
+        "ios",
+        "android",
+        "apk",
+        "zsign",
+        "resign",
+        "packaging"
+      ],
+      "icon": "https://raw.githubusercontent.com/hjdhnx/zcode-plugins/main/assets/ipa-build/icon.png",
+      "heroImage": "https://raw.githubusercontent.com/hjdhnx/zcode-plugins/main/assets/ipa-build/hero.png",
+      "author": {
+        "name": "hjdhnx",
+        "url": "https://github.com/hjdhnx"
+      },
+      "homepage": "https://github.com/hjdhnx/zcode-plugins/tree/main/plugins/ipa-build",
+      "license": "MIT"
+    }
+  ]
+}
