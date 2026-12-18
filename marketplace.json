@@ -34,8 +34,8 @@
         "resign",
         "packaging"
       ],
-      "icon": "https://raw.githubusercontent.com/hjdhnx/zcode-plugins/main/assets/ipa-build/icon.png",
-      "heroImage": "https://raw.githubusercontent.com/hjdhnx/zcode-plugins/main/assets/ipa-build/hero.png",
+      "icon": "https://cdn.jsdelivr.net/gh/hjdhnx/zcode-plugins@main/assets/ipa-build/icon.png",
+      "heroImage": "https://cdn.jsdelivr.net/gh/hjdhnx/zcode-plugins@main/assets/ipa-build/hero.png",
       "author": {
         "name": "hjdhnx",
         "url": "https://github.com/hjdhnx"
