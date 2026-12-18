@@ -235,15 +235,17 @@ def main() -> int:
                     if problem:
                         err(f"{label}: assets/{rel}: {problem}")
             elif icon.startswith("https://cdn.jsdelivr.net/gh/"):
+                # https://cdn.jsdelivr.net/gh/<owner>/<repo>@<ref>/assets/<plugin>/icon.png
                 parts = icon.split("/")
-                if len(parts) >= 7:
-                    local = ROOT / "assets" / "/".join(parts[6:])
+                if len(parts) >= 8 and parts[6] == "assets":
+                    rel = "/".join(parts[7:])
+                    local = (ROOT / "assets" / rel).resolve()
                     if not local.is_file():
-                        err(f"{label}: icon asset not found at assets/{'/'.join(parts[6:])}")
+                        err(f"{label}: icon asset not found at assets/{rel}")
                     else:
                         problem = check_png(local)
                         if problem:
-                            err(f"{label}: icon asset invalid: {problem}")
+                            err(f"{label}: assets/{rel}: {problem}")
 
     plugins_root = ROOT / "plugins"
     if plugins_root.is_dir():
