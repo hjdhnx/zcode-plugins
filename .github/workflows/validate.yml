@@ -20,9 +20,11 @@ jobs:
       - name: Validate marketplace and plugins
         run: python3 scripts/validate.py
       - name: Check Python entry scripts compile
+        env:
+          PYTHONPYCACHEPREFIX: ${{ runner.temp }}/pycache
         run: |
           python3 -m py_compile plugins/ipa-build/skills/ipa-build/scripts/ipa.py plugins/ipa-build/skills/ipa-build/scripts/apk.py
-      - name: Ensure no bytecode artifacts were created
+      - name: Ensure no bytecode artifacts are in the repository
         run: |
-          find plugins -name '__pycache__' -o -name '*.pyc' | tee /tmp/pyc.txt
-          test ! -s /tmp/pyc.txt
+          found="$(find plugins -name '__pycache__' -o -name '*.pyc' -o -name '*.pyo')"
+          if [ -n "$found" ]; then printf '%s\n' "$found"; exit 1; fi
