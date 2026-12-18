@@ -26,7 +26,7 @@ import tempfile
 import zipfile
 from xml.sax.saxutils import escape
 
-VERSION = "1.6.1"
+VERSION = "1.6.2"
 SDK_SHA = "1d55ed9e66a37c0e6813c5be29df6f64f1ce448f58911a6cb87db07d5f6b8c58"
 ZSIGN_SHA = "abc1087da5a410c42fdbb8e90049802c2cc6c03fcd0ebb6d5c315b17f6d26a87"
 DEBUG_KEY_SHA = "d3b31b0a506537308316bb88d73642b0ea42978e50612dc1939da165993143d7"
